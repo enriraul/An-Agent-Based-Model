@@ -1,0 +1,4 @@
+Number_of_agents = 1000000
+Number_of_iteration = aprox 1000000
+Accretion_probability= 1.25,1.3,1.35
+Fragmentation_probability=  1x10^-4, 1x10^-5
